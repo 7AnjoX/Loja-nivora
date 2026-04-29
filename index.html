@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nivora-RP</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00ff66',
+                        secondary: '#ffcc00',
+                        danger: '#ff2222',
+                        roxo: '#9933ff',
+                        laranja: '#ff7700',
+                        dark: '#0a0a0a'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 0 0 8px currentColor;
+            }
+            .bg-blur {
+                backdrop-filter: blur(8px);
+                -webkit-backdrop-filter: blur(8px);
+            }
+        }
+    </style>
+</head>
+<body class="bg-dark text-white min-h-screen" style="background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), url('COLE_AQUI_O_LINK_DA_SUA_IMAGEM') center/cover no-repeat fixed;">
+    
+    <div class="container mx-auto px-4 py-8 max-w-2xl">
+        
+        <!-- Cabeçalho -->
+        <div class="text-center mb-10">
+            <h1 class="text-[clamp(2.5rem,8vw,4.5rem)] font-extrabold text-roxo text-shadow mb-2 drop-shadow-[0_0_15px_rgba(153,51,255,0.5)]">NIVORA ROLEPLAY</h1>
+            <p class="text-lg text-gray-300">O melhor servidor de Roleplay para você!</p>
+        </div>
+
+        <!-- Contatos Comerciais -->
+        <div class="border-2 border-whatsapp rounded-xl p-4 mb-6 bg-black/40 bg-blur shadow-lg shadow-green-500/10 text-center">
+            <h3 class="text-green-400 font-bold text-lg mb-2 flex items-center justify-center gap-2">
+                <i class="fa-brands fa-whatsapp"></i> CONTATOS COMERCIAIS
+            </h3>
+            <div class="space-y-1 text-gray-200">
+                <p>7AnjoX: (44) 99114-8268</p>
+                <p>7BielX: (34) 99111-6468</p>
+            </div>
+        </div>
+
+
+        <!-- Seção Promoções -->
+        <div class="border-2 border-secondary rounded-xl p-6 mb-6 bg-black/40 bg-blur shadow-lg shadow-secondary/10">
+            <div class="flex items-center gap-3 mb-4">
+                <i class="fa-solid fa-ticket text-secondary text-3xl"></i>
+                <h2 class="text-secondary text-2xl font-bold">PROMOÇÕES ESPECIAIS</h2>
+            </div>
+            <p class="mb-3 text-lg">Use cupons e ganhe até <span class="font-bold text-secondary">50% de desconto</span> no pagamento via PIX!</p>
+            <div class="space-y-2">
+                <p class="flex items-center gap-2">
+                    <span class="bg-danger px-3 py-1 rounded font-bold">LANCAMENTO20</span>
+                    <span>= 20% OFF</span>
+                </p>
+                <p class="flex items-center gap-2">
+                    <span class="bg-primary px-3 py-1 rounded font-bold">NIVORA10</span>
+                    <span>= 10% OFF extra</span>
+                </p>
+            </div>
+        </div>
+
+
+        <!-- Seção Recarregar -->
+        <div class="border-2 border-primary rounded-xl p-6 mb-6 bg-black/40 bg-blur shadow-lg shadow-primary/10">
+            <div class="flex items-center gap-3 mb-4">
+                <i class="fa-solid fa-coins text-primary text-3xl"></i>
+                <h2 class="text-primary text-2xl font-bold">RECARREGAR MOEDAS</h2>
+            </div>
+            <div class="bg-yellow-500/20 border border-yellow-500 text-yellow-300 p-3 rounded-lg flex items-center gap-2 mb-6">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+                <span class="font-medium">Valor mínimo de compra: R$ 5,00</span>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-4">
+                <!-- Cash -->
+                <div class="bg-dark/60 rounded-lg p-4 border border-gray-700">
+                    <h3 class="text-xl font-bold text-white flex items-center gap-2 mb-3">
+                        <i class="fa-solid fa-sack-dollar text-primary"></i> CASH
+                    </h3>
+                    <p class="text-gray-300 mb-3">1.000 Cash = R$ 1,00</p>
+                    <div class="flex items-center justify-between mb-4">
+                        <button class="w-10 h-10 bg-danger/80 hover:bg-danger rounded-lg flex items-center justify-center text-xl font-bold transition">-</button>
+                        <input type="text" value="1000" class="w-24 text-center py-2 rounded-lg bg-gray-800 border border-gray-600 text-white text-lg font-bold" readonly>
+                        <button class="w-10 h-10 bg-primary/80 hover:bg-primary rounded-lg flex items-center justify-center text-xl font-bold transition">+</button>
+                    </div>
+                    <a href="https://wa.me/5544991148268?text=Olá!%20Quero%20comprar%201.000%20Cash%20-%20Valor:%20R$%201,00" target="_blank" class="block w-full bg-green-500 hover:bg-green-600 text-black font-bold py-2 px-4 rounded-lg text-center transition">
+                        <i class="fa-brands fa-whatsapp mr-1"></i> Comprar com 7AnjoX
+                    </a>
+                    <a href="https://wa.me/5534991116468?text=Olá!%20Quero%20comprar%201.000%20Cash%20-%20Valor:%20R$%201,00" target="_blank" class="block w-full bg-green-500 hover:bg-green-600 text-black font-bold py-2 px-4 rounded-lg text-center transition mt-2">
+                        <i class="fa-brands fa-whatsapp mr-1"></i> Comprar com 7BielX
+                    </a>
+                </div>
+
+                <!-- Coins -->
+                <div class="bg-dark/60 rounded-lg p-4 border border-gray-700">
+                    <h3 class="text-xl font-bold text-white flex items-center gap-2 mb-3">
+                        <i class="fa-solid fa-gem text-secondary"></i> COINS
+                    </h3>
+                    <p class="text-gray-300 mb-3">1 Coin = R$ 10,00</p>
+                    <div class="flex items-center justify-between mb-4">
+                        <button class="w-10 h-10 bg-danger/80 hover:bg-danger rounded-lg flex items-center justify-center text-xl font-bold transition">-</button>
+                        <input type="text" value="1" class="w-24 text-center py-2 rounded-lg bg-gray-800 border border-gray-600 text-white text-lg font-bold" readonly>
+                        <button class="w-10 h-10 bg-primary/80 hover:bg-primary rounded-lg flex items-center justify-center text-xl font-bold transition">+</button>
+                    </div>
+                    <a href="https://wa.me/5544991148268?text=Olá!%20Quero%20comprar%201%20Coin%20-%20Valor:%20R$%2010,00" target="_blank" class="block w-full bg-green-500 hover:bg-green-600 text-black font-bold py-2 px-4 rounded-lg text-center transition">
+                        <i class="fa-brands fa-whatsapp mr-1"></i> Comprar com 7AnjoX
+                    </a>
+                    <a href="https://wa.me/5534991116468?text=Olá!%20Quero%20comprar%201%20Coin%20-%20Valor:%20R$%2010,00" target="_blank" class="block w-full bg-green-500 hover:bg-green-600 text-black font-bold py-2 px-4 rounded-lg text-center transition mt-2">
+                        <i class="fa-brands fa-whatsapp mr-1"></i> Comprar com 7BielX
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Seção Loja -->
+        <div class="border-2 border-roxo rounded-xl p-6 mb-6 bg-black/40 bg-blur shadow-lg shadow-roxo/10">
+            <div class="flex items-center gap-3 mb-6">
+                <i class="fa-solid fa-cart-shopping text-roxo text-3xl"></i>
+                <h2 class="text-roxo text-2xl font-bold">ITENS E SERVIÇOS</h2>
+            </div>
+
+
+            <!-- Pacotes Família -->
+            <div class="mb-8">
+                <h3 class="flex items-center gap-2 text-xl font-bold text-laranja mb-4 border-b border-gray-700 pb-2">
+                    <i class="fa-solid fa-users"></i> PACOTES DE FAMÍLIA
+                </h3>
+                <ul class="space-y-3 pl-1">
+                    <li class="flex flex-col gap-2 bg-dark/40 p-3 rounded-lg border border-gray-800">
+                        <div class="flex justify-between items-center">
+                            <span class="font-medium">🏠 Família Normal</span>
+                            <span class="font-bold text-secondary">R$ 25,00</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <a href="https://wa.me/5544991148268?text=Olá!%20Quero%20comprar:%20Família%20Normal%20-%20R$%2025,00" target="_blank" class="bg-green-500 hover:bg-green-600 text-black font-bold py-1 px-2 rounded text-center text-sm transition">
+                                <i class="fa-brands fa-whatsapp mr-1"></i> 7AnjoX
+                            </a>
+                            <a href="https://wa.me/5534991116468?text=Olá!%20Quero%20comprar:%20Família%20Normal%20-%20R$%2025,00" target="_blank" class="bg-green-500 hover:bg-green-600 text-black font-bold py-1 px-2 rounded text-center text-sm transition">
+                                <i class="fa-brands fa-whatsapp mr-1"></i> 7BielX
+                            </a>
+                        </div>
+                    </li>
+                    <li class="flex flex-col gap-2 bg-dark/40 p-3 rounded-lg border border-gray-800">
+                        <div class="flex justify-between items-center">
+                            <span class="font-medium">💎 Família com VIP</span>
+                            <span class="font-bold text-secondary">R$ 45,00</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <a href="https://wa.me/5544991148268?text=Olá!%20Quero%20comprar:%20Família%20com%20VIP%20-%20R$%2045,00" target="_blank" class="bg-green-500 hover:bg-green-600 text-black font-bold py-1 px-2 rounded text-center text-sm transition">
+                                <i class="fa-brands fa-whatsapp mr-1"></i> 7AnjoX
+                            </a>
+                            <a href="https://wa.me/5534991116468?text=Olá!%20Quero%20comprar:%20Família%20com%20VIP%20-%20R$%2045,00" target="_blank" class="bg-green-500 hover:bg-green-600 text-black font-bold py-1 px-2 rounded text-center text-sm transition">
+                                <i class="fa-brands fa-whatsapp mr-1"></i> 7BielX
+                            </a>
+                        </div>
+                    </li>
+                    <li class="flex flex-col gap-2 bg-dark/40 p-3 rounded-lg border border-gray-800">
+                        <div class="flex justify-between items-center">
+                            <span class="font-medium">🔫 Família VIP + Itens Exclusivos</span>
+                            <span class="font-bold text-secondary">R$ 70,00</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <a href="https://wa.me/5544991148268?text=Olá!%20Quero%20comprar:%20Família%20VIP%20+%20Itens%20Exclusivos%20-%20R$%2070,00" target="_blank" class="bg-green-500 hover:bg-green-600 text-black font-bold py-1 px-2 rounded text-center text-sm transition">
+                                <i class="fa-brands fa-whatsapp mr-1"></i> 7AnjoX
+                            </a>
+                            <a href="https://wa.me/5534991116468?text=Olá!%20Quero%20comprar:%20Família%20VIP%20+%20Itens%20Exclusivos%20-%20R$%2070,00" target="_blank" class="bg-green-500 hover:bg-green-600 text-black font-bold py-1 px-2 rounded text-center text-sm transition">
+                                <i class="fa-brands fa-whatsapp mr-1"></i> 7BielX
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+
+            <!-- VIP 30 Dias -->
+            <div class="mb-8">
+                <h3 class="flex items-center gap-2 text-xl font-bold text-laranja mb-4 border-b border-gray-700 pb-2">
+                    <i class="fa-solid fa-star"></i> VIP 30 DIAS
+                </h3>
+                <ul class="space-y-3 pl-1">
+                    <li class="flex flex-col gap-2 bg-dark/40 p-3 rounded-lg border border-gray-800">
+                        <div class="flex justify-between items-center">
+                            <span class="font-medium">🟢 VIP Básico</span>
+                            <span class="font-bold text-secondary">R$ 10,00</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <a href="https://wa.me/5544991148268?text=Olá!%2
